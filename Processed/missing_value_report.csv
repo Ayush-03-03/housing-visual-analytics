@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Missing_Values,Missing_%
+QS405EW_tenure_2011,348,18,0,0.0
+QS407EW_rooms_2011,348,14,0,0.0
+QS113EW_household_2011,348,35,0,0.0
+QS203EW_birth_2011,348,82,0,0.0
+TS054_tenure_2021,331,16,0,0.0
+TS052_occupancy_2021,331,9,0,0.0
+TS044_accommodation_2021,331,12,0,0.0
